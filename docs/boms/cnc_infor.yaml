@@ -1,0 +1,14 @@
+cnc_infor
+---
+tags:
+  - boms-cnc-infor
+parameters:
+  - in: path
+    name: name
+    required: true
+responses:
+  200:
+    description: Redirects to the original link
+
+  400:
+    description: not found

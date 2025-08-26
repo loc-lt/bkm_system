@@ -1,0 +1,31 @@
+tooltype_dmc_detail
+---
+tags:
+  - tool_infors-receipt
+parameters:
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "date_start"
+        - "date_end"
+        - "product_name"
+      properties:
+        date_start:
+          type: "date_start"
+          example: "yyyy-mm-dd"
+        date_end:
+          type: "date_end"
+          example: "yyyy-mm-dd"
+        product_name:
+          type: "product_name"
+          example: "xxxxxx"
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

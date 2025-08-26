@@ -1,0 +1,14 @@
+tool_limit_detail
+---
+tags:
+  - tool_infors-tool_assessment
+parameters:
+  - in: path
+    name: machine_name
+    required: true
+responses:
+  200:
+    description: Redirects to the original link
+
+  400:
+    description: not found

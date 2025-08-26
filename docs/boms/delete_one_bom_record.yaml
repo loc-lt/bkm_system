@@ -1,0 +1,14 @@
+delete
+---
+tags:
+  - boms-CURD
+parameters:
+  - in: path
+    name: id
+    required: true
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

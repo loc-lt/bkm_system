@@ -1,0 +1,29 @@
+save
+---
+tags:
+  - work_order-count_setting
+parameters:
+  - in: path
+    name: work_order
+    required: true
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "data"
+      properties:
+        data:
+          type: "data"
+          example: [{'machine-code': xxxxxx, 'count-setting': xxxxxx}, 
+                    {'machine-code': yyyyyy, 'count-setting': yyyyyy},
+                    {'machine-code': zzzzzz, 'count-setting': zzzzzz},
+                    {'machine-code': tttttt, 'count-setting': tttttt}]
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

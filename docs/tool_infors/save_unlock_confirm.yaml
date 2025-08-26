@@ -1,0 +1,35 @@
+save_unlock_confirm
+---
+tags:
+  - tool_infors-tool_assessment
+parameters:
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "datetime"
+        - "user-change"
+        - "machine"
+        - "note"
+      properties:
+        datetime:
+          type: "datetime"
+          example: "yyyy-mm-dd hh:mm:ss"
+        user-change:
+          type: "user-change"
+          example: "XXXXXXXX"
+        machine:
+          type: "machine"
+          example: "XXXXXXXX"
+        note:
+          type: "note"
+          example: "XXXXXXXX"
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

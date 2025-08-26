@@ -1,0 +1,52 @@
+check_task_inputs
+---
+tags:
+  - cmm_plan_oi-task_input
+parameters:
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "product"
+        - "machine"
+        - "line"
+        - "num-draw-data"
+      properties:
+        machine:
+          type: "machine"
+          example: "XXXXXXXX"
+        line:
+          type: "line"
+          example: "XXXXXXXX"
+        product:
+          type: "product"
+          example: "XXXXXXXX"
+        num-draw-data:
+          type: "num-draw-data"
+          example: [
+                    {
+                        "actual": "xxxx",
+                        "nominal": "xxxx",
+                        "upper": "xxxx",
+                        "lower":"xxxx",
+                        "num_draw": "xxxx",
+                        "type": "xxxx"
+                    },
+                    {
+                        "actual": "xxxx",
+                        "nominal": "xxxx",
+                        "upper": "xxxx",
+                        "lower":"xxxx",
+                        "num_draw": "xxxx",
+                        "type": "xxxx"
+                    }
+                   ]
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

@@ -1,0 +1,74 @@
+update
+---
+tags:
+  - arbors-CRUD
+parameters:
+  - in: path
+    name: code
+    required: true
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "arbor-type"
+        - "tool-type"
+        - "num-of-knifeheads"
+        - "toollife-limit"
+        - "life"
+        - "machine"
+        - "tool-holder"
+        - "length"
+        - "l-repair"
+        - "d-repair"
+        - "status"
+        - "work-order"
+        - "product-name"
+      properties:
+        arbor-type:
+          type: "arbor-type"
+          example: "XXXXXXXX"
+        tool-type:
+          type: "tool-type"
+          example: "XXXXXXXX"
+        num-of-knifeheads:
+          type: "num-of-knifeheads"
+          example: "XXXXXXXX"
+        toollife-limit:
+          type: "toollife-limit"
+          example: "XXXXXXXX"
+        life:
+          type: "life"
+          example: "XXXXXXXX"
+        machine:
+          type: "machine"
+          example: "XXXXXXXX"
+        tool-holder:
+          type: "tool-holder"
+          example: "XXXXXXXX"
+        length:
+          type: "length"
+          example: "XXXXXXXX"
+        l-repair:
+          type: "l-repair"
+          example: "XXXXXXXX"
+        d-repair:
+          type: "d-repair"
+          example: "XXXXXXXX"
+        status:
+          type: "status"
+          example: "XXXXXXXX"
+        work-order:
+          type: "work-order"
+          example: "XXXXXXXX"
+        product-name:
+          type: "product-name"
+          example: "XXXXXXXX"
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

@@ -1,0 +1,17 @@
+delete
+---
+tags:
+  - vending
+parameters:
+  - in: path
+    name: area
+    required: true
+  - in: path
+    name: position
+    required: true
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

@@ -1,0 +1,31 @@
+machine_histories_period
+---
+tags:
+  - tool_infors-machine_histories
+parameters:
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "time-start"
+        - "time-end"
+        - "machines"
+      properties:
+        time-start:
+          type: "time-start"
+          example: "yyyy-mm-dd hh:mm:ss"
+        time-end:
+          type: "time-end"
+          example: "yyyy-mm-dd hh:mm:ss"
+        machines:
+          type: "machines"
+          example: [MC1, MC2, ...]
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

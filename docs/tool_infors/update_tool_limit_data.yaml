@@ -1,0 +1,29 @@
+update_tool_limit
+---
+tags:
+  - tool_infors-tool_assessment
+parameters:
+  - in: path
+    name: machine_code
+    required: true
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "data"
+      properties:
+        data:
+          type: "data"
+          example: [{'tool_holder': xxxxxx, 'tool_limits': [{'position': xxxxxx, 'min': xxxxxx, 'max': xxxxxx}]}, 
+                    {'tool_holder': yyyyyy, 'tool_limits': [{'position': yyyyyy, 'min': yyyyyy, 'max': yyyyyy}]},
+                    {'tool_holder': zzzzzz, 'tool_limits': [{'position': zzzzzz, 'min': zzzzzz, 'max': zzzzzz}]},
+                    {'tool_holder': tttttt, 'tool_limits': [{'position': tttttt, 'min': tttttt, 'max': tttttt}]}]
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

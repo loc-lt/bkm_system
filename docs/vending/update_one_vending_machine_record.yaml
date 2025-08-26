@@ -1,0 +1,57 @@
+update
+---
+tags:
+  - vending
+parameters:
+  - in: path
+    name: area
+    required: true
+  - in: path
+    name: position
+    required: true
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "row"
+        - "col"
+        - "cutter-model"
+        - "cutter-type"
+        - "knife-number"
+        - "available"
+        - "last-replenish-time"
+        - "remarks"
+      properties:
+        row:
+          type: "row"
+          example: "XXXXXXXX"
+        col:
+          type: "col"
+          example: "XXXXXXXX"
+        cutter-model:
+          type: "cutter-model"
+          example: "XXXXXXXX"
+        cutter-type:
+          type: "cutter-type"
+          example: "XXXXXXXX"
+        knife-number:
+          type: "knife-number"
+          example: "XXXXXXXX"
+        available:
+          type: "available"
+          example: "XXXXXXXX"
+        last-replenish-time:
+          type: "last-replenish-time"
+          example: "XXXXXXXX"
+        remarks:
+          type: "remarks"
+          example: "XXXXXXXX"
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

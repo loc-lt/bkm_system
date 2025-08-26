@@ -1,0 +1,55 @@
+save_knife_addition
+---
+tags:
+  - work_order-knife_addition
+parameters:
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "work-order"
+        - "username"
+        - "machine-name"
+        - "count-setting"
+        - "knife-addition-details"
+      properties:
+        work-order:
+          type: "work-order"
+          example: "531NC-240700139_X5"
+        username:
+          type: "username"
+          example: "Test User"
+        machine-name:
+          type: "machine-name"
+          example: "MC66"
+        count-setting:
+          type: "count-setting"
+          example: "84"
+        knife-addition-details:
+          type: "knife-addition-details"
+          example: [{"num_of_knifes": 1, "tool_type": "FGBA01-7XD8X13"}, 
+                    {"num_of_knifes": 1, "tool_type": "FGBA03- 5.1X35X82L"}, 
+                    {"num_of_knifes": 1, "tool_type": "FGBA05-3X90X100L"}, 
+                    {"num_of_knifes": 1, "tool_type": "FGBB01-T34A-R45H01C"}, 
+                    {"num_of_knifes": 1, "tool_type": "FGBD01-4EN-11.6X37"}, 
+                    {"num_of_knifes": 2, "tool_type": "FGBD01-4EN-4X90X110"}, 
+                    {"num_of_knifes": 1, "tool_type": "FGBD01-4EN-7.6X8X76"}, 
+                    {"num_of_knifes": 1, "tool_type": "FGBD01-4EN-8.3X22X75"}, 
+                    {"num_of_knifes": 1, "tool_type": "FGBD01-4EN-8R1H32", "extra": "1", "note": "test"}, 
+                    {"num_of_knifes": 1, "tool_type": "FGBD01-4EN-D090-L075"}, 
+                    {"num_of_knifes": 1, "tool_type": "FGBD01-4EN-D13.02X80"}, 
+                    {"num_of_knifes": 1, "tool_type": "FGBD01-4EN-EL20-10.0"}, 
+                    {"num_of_knifes": 1, "tool_type": "FGBD01-8X48C"}, 
+                    {"num_of_knifes": 1, "tool_type": "FGBD04-A23X1002M5-ME"}, 
+                    {"num_of_knifes": 2, "tool_type": "FGBD04-SCET050204"}, 
+                    {"num_of_knifes": 2, "tool_type": "FGBDA1-6NGUMSDEX021"}, 
+                    {"num_of_knifes": 2, "tool_type": "FGBE01-D15X40D16X100"}]
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

@@ -1,0 +1,31 @@
+search_data
+---
+tags:
+  - work_order-search
+parameters:
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "time-start"
+        - "time-end"
+        - "work-shop"
+      properties:
+        time-start:
+          type: "time-start"
+          example: "yyyy-mm-dd hh:mm:ss"
+        time-end:
+          type: "time-end"
+          example: "yyyy-mm-dd hh:mm:ss"
+        work-shop:
+          type: "work-shop"
+          example: "XXXXXX"
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

@@ -1,0 +1,27 @@
+removetoolcnc
+---
+tags:
+  - cnc_tool
+parameters:
+  - name: body
+    description: The body should contain the parameter
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "ArborCode"
+        - "Status"
+      properties:
+        ArborCode:
+          type: "ArborCode"
+          example: "XXXXX"
+        Status:
+          type: "Status"
+          example: "XXXXX"
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

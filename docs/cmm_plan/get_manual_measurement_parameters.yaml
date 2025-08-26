@@ -1,0 +1,17 @@
+get_parameters_by_measurement_type
+---
+tags:
+  - cmm_plan_oi-parameters
+parameters:
+  - in: path
+    name: product
+    required: true
+  - in: path
+    name: measurement_type
+    required: true
+responses:
+  200:
+    description: Redirects to the original link
+
+  400:
+    description: not found

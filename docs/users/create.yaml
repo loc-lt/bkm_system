@@ -1,0 +1,31 @@
+create
+---
+tags:
+  - users
+parameters:
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "username"
+        - "display-name"
+        - "password"
+      properties:
+        username:
+          type: "username"
+          example: 'xxxxxx'
+        display-name:
+          type: "display-name"
+          example: 'xxxxxx'
+        password:
+          type: "password"
+          example: 'xxxxxx'
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

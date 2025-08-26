@@ -1,0 +1,31 @@
+update_target_setting
+---
+tags:
+  - bonus
+parameters:
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "id"
+        - "worker-code"
+        - "password"
+      properties:
+        id:
+          type: "id"
+          example: "xxxx"
+        worker-code:
+          type: "worker-code"
+          example: "xxxxxx"
+        password:
+          type: "password"
+          example: "xxxxxx"
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

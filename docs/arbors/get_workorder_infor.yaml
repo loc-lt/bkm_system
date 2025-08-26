@@ -1,0 +1,14 @@
+workorder_infors
+---
+tags:
+  - arbors-others
+parameters:
+  - in: path
+    name: code
+    required: true
+responses:
+  200:
+    description: Redirects to the original link
+
+  400:
+    description: not found

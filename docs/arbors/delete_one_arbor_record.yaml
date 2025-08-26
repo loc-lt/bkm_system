@@ -1,0 +1,14 @@
+delete
+---
+tags:
+  - arbors-CRUD
+parameters:
+  - in: path
+    name: arbor_code
+    required: true
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

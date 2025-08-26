@@ -1,0 +1,14 @@
+project_details
+---
+tags:
+  - fmea
+parameters:
+  - in: path
+    name: fmea_id
+    required: true
+responses:
+  200:
+    description: Redirects to the original link
+
+  400:
+    description: not found

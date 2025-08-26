@@ -1,0 +1,30 @@
+bonus_download
+---
+tags:
+  - bonus
+parameters:
+  - in: path
+    name: workshop
+    required: true
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "date-start"
+        - "date-end"
+      properties:
+        date-start:
+          type: "date-start"
+          example: "yyyy-mm-dd"
+        date-end:
+          type: "date-end"
+          example: "yyyy-mm-dd"
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

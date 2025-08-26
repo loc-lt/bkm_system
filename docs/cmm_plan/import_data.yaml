@@ -1,0 +1,27 @@
+import_parameters_data
+---
+tags:
+  - cmm_plan_oi-parameters
+parameters:
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "data"
+        - "username"
+      properties:
+        data:
+          type: "data"
+          example: xxxx
+        username:
+          type: "username"
+          example: xxxx
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

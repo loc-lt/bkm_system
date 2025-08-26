@@ -1,0 +1,17 @@
+get_knike_quantity
+---
+tags:
+  - work_order-calculate_quantity
+parameters:
+  - in: path
+    name: dmc
+    required: true
+  - in: path
+    name: count
+    required: true
+responses:
+  200:
+    description: Redirects to the original link
+
+  400:
+    description: not found

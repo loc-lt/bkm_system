@@ -1,0 +1,14 @@
+knife_workorder_details
+---
+tags:
+  - work_order-count_setting
+parameters:
+  - in: path
+    name: work_order
+    required: true
+responses:
+  200:
+    description: Redirects to the original link
+
+  400:
+    description: not found

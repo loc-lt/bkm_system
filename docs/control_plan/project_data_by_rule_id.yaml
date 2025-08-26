@@ -1,0 +1,17 @@
+project_details_by_rule_id
+---
+tags:
+  - control_plan
+parameters:
+  - in: path
+    name: product_type
+    required: true
+  - in: path
+    name: rule_id
+    required: true
+responses:
+  200:
+    description: Redirects to the original link
+
+  400:
+    description: not found

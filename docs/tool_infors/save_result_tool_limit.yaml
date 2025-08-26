@@ -1,0 +1,55 @@
+save_tool_limit_result
+---
+tags:
+  - tool_infors-tool_assessment
+parameters:
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "data"
+      properties:
+        data:
+          type: "data"
+          example:
+            {   "machine": "MMMMM",
+                "time-check": "yyyy-MM-dd HH:mm:ss.fff",
+                "assessment-data": [
+                    {
+                        "tool-limits": [
+                            {
+                                "result": "xxxx",
+                                "position": "xxxx",
+                                "current": "xxxx"
+                            }
+                        ],
+                        "result": "xxxx",
+                        "tool-holder": xxxx
+                    },
+                    {
+                        "tool-limits": [
+                            {
+                                "result": "yyyy",
+                                "position": "yyyy",
+                                "current": "yyyy"
+                            },
+                            {
+                                "result": "yyyy",
+                                "position": "yyyy",
+                                "current": "yyyy"
+                            }
+                        ],
+                        "result": "yyyy",
+                        "tool-holder": yyyy
+                    }
+                ]
+            }
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

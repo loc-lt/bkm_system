@@ -1,0 +1,17 @@
+information
+---
+tags:
+  - tool_infors-machine_histories
+parameters:
+  - in: path
+    name: machine
+    required: true
+  - in: path
+    name: tool_holder
+    required: true
+responses:
+  200:
+    description: Redirects to the original link
+
+  400:
+    description: not found

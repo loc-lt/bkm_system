@@ -1,0 +1,62 @@
+update
+---
+tags:
+  - boms-CURD
+parameters:
+  - in: path
+    name: id
+    required: true
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "machine-name"
+        - "dmc-product"
+        - "op"
+        - "tool-type"
+        - "tool-holder"
+        - "arbor-type"
+        - "quantity-of-toolheads"
+        - "tool-usage"
+        - "diameter"
+        - "tolerance"
+      properties:
+        machine-name:
+          type: "machine-name"
+          example: "XXXXXXXX"
+        dmc-product:
+          type: "dmc-product"
+          example: "XXXXXXXX"
+        op:
+          type: "op"
+          example: "XXXXXXXX"
+        tool-type:
+          type: "tool-type"
+          example: "XXXXXXXX"
+        tool-holder:
+          type: "tool-holder"
+          example: "XXXXXXXX"
+        arbor-type:
+          type: "arbor-type"
+          example: "XXXXXXXX"
+        quantity-of-toolheads:
+          type: "quantity-of-toolheads"
+          example: "XXXXXXXX"
+        tool-usage:
+          type: "tool-usage"
+          example: "XXXXXXXX"
+        diameter:
+          type: "diameter"
+          example: "XXXXXXXX"
+        tolerance:
+          type: "tolerance"
+          example: "XXXXXXXX"
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

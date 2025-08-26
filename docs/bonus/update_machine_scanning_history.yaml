@@ -1,0 +1,35 @@
+update_machine_scanning_history
+---
+tags:
+  - bonus
+parameters:
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "password"
+        - "worker-code"
+        - "new-target"
+        - "shift"
+      properties:
+        password:
+          type: "password"
+          example: "xxxx"
+        worker-code:
+          type: "worker-code"
+          example: "xxxxxx"
+        new-target:
+          type: "new-target"
+          example: "xxxxxx"
+        shift:
+          type: "shift"
+          example: "xxxxxx"
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

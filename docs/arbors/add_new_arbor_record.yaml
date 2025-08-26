@@ -1,0 +1,27 @@
+create
+---
+tags:
+  - arbors-CRUD
+parameters:
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "arbor-code"
+        - "arbor-type"
+      properties:
+        arbor-code:
+          type: "arbor-code"
+          example: "XXXXXXXX"
+        arbor-code:
+          type: "arbor-code"
+          example: "XXXXXXXX"
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

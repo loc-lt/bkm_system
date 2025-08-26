@@ -1,0 +1,35 @@
+ng_product_history_download
+---
+tags:
+  - bonus
+parameters:
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "day-start"
+        - "day-end"
+        - "time-start"
+        - "time-end"
+      properties:
+        day-start:
+          type: "day-start"
+          example: "yyyy-mm-dd"
+        day-end:
+          type: "day-end"
+          example: "yyyy-mm-dd"
+        time-start:
+          type: "time-start"
+          example: "hh:mm:ss"
+        time-end:
+          type: "time-end"
+          example: "hh:mm:ss"
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

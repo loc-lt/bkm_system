@@ -1,0 +1,266 @@
+-------------------Log----------------25/03/01-08:38:01
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 188, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 4 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-08:40:28
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 189, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 4 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-08:42:39
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 188, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 4 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-08:45:15
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 189, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 4 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-08:45:39
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 189, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 16 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-08:59:29
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 188, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 16 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:00:16
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 189, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 16 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:01:15
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 189, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 16 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:01:41
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 189, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 16 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:01:50
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 189, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 16 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:02:34
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 189, in import_fmea_data
+    cursor.execute(
+pyodbc.Error: ('21S01', '[21S01] [Microsoft][ODBC SQL Server Driver][SQL Server]Column name or number of supplied values does not match table definition. (213) (SQLExecDirectW); [21S01] [Microsoft][ODBC SQL Server Driver][SQL Server]Statement(s) could not be prepared. (8180)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:05:04
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 178, in import_fmea_data
+    cursor.execute(
+pyodbc.Error: ('21S01', '[21S01] [Microsoft][ODBC SQL Server Driver][SQL Server]Column name or number of supplied values does not match table definition. (213) (SQLExecDirectW); [21S01] [Microsoft][ODBC SQL Server Driver][SQL Server]Statement(s) could not be prepared. (8180)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:05:06
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 178, in import_fmea_data
+    cursor.execute(
+pyodbc.Error: ('21S01', '[21S01] [Microsoft][ODBC SQL Server Driver][SQL Server]Column name or number of supplied values does not match table definition. (213) (SQLExecDirectW); [21S01] [Microsoft][ODBC SQL Server Driver][SQL Server]Statement(s) could not be prepared. (8180)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:05:56
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 178, in import_fmea_data
+    cursor.execute(
+pyodbc.Error: ('21S01', '[21S01] [Microsoft][ODBC SQL Server Driver][SQL Server]Column name or number of supplied values does not match table definition. (213) (SQLExecDirectW); [21S01] [Microsoft][ODBC SQL Server Driver][SQL Server]Statement(s) could not be prepared. (8180)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:09:41
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 186, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('The SQL contains 18 parameter markers, but 22 parameters were supplied', 'HY000')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:14:06
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 186, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 16 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:14:40
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 186, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 16 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:16:50
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 186, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('The SQL contains 21 parameter markers, but 20 parameters were supplied', 'HY000')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:17:01
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 186, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 16 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:32:15
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 186, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 16 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:33:31
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 186, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 16 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:36:31
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 186, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 16 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:41:25
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 187, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 16 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:45:42
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 188, in import_fmea_data
+    query = "INSERT INTO [BKM].[dbo].[PFMEA_Projects] (fmea_id, project_name, flow_type, fmea_type, version, rd2_number, parts_name, rd2_version, original_date, original_man, customer, lastest_version_date, official_release_date, customer_drawing, team_member) VALUES ('"+fmea_projects_data_dict['fmea_id']+"','"+fmea_projects_data_dict['project_name']+"','"+fmea_projects_data_dict['flow_type']+"','"+fmea_projects_data_dict['fmea_type']+"','"+fmea_projects_data_dict['version']+"','"+fmea_projects_data_dict['rd2_number']+"','"+fmea_projects_data_dict['parts_name']+"','"+fmea_projects_data_dict['rd2_version']+"','"+fmea_projects_data_dict['original_date']+"','"+fmea_projects_data_dict['original_man']+"','"+fmea_projects_data_dict['customer']+"','"+fmea_projects_data_dict['latest_version_date']+"','"+fmea_projects_data_dict['official_release_date']+"','"+fmea_projects_data_dict['customer_drawing']+"','"+fmea_projects_data_dict['team_member']+"')"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: can only concatenate str (not "int") to str
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:46:01
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 191, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 16 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:49:24
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 188, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 16 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:58:58
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 194, in import_fmea_data
+    convert_to_datetime(fmea_projects_data_dict['original_date']),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 26, in convert_to_datetime
+    converted_date = base_date + timedelta(days=serial_date)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported type for timedelta days component: str
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-09:59:40
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 197, in import_fmea_data
+    convert_to_datetime(fmea_projects_data_dict['latest_version_date']),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 26, in convert_to_datetime
+    converted_date = base_date + timedelta(days=serial_date)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported type for timedelta days component: str
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-10:01:29
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 203, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 16 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-10:05:33
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 204, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 16 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-10:08:20
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 205, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 16 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-10:09:00
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 204, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 16 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-10:10:01
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 206, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', '[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The incoming tabular data stream (TDS) remote procedure call (RPC) protocol stream is incorrect. Parameter 16 (""): The supplied value is not a valid instance of data type float. Check the source data for invalid values. An example of an invalid value is data of numeric type with scale greater than precision. (8023) (SQLExecDirectW)')
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-10:10:54
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 146, in import_fmea_data
+    print(isNaN(fmea_projects_data_dict['official_release_date']))
+                ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'official_release_date'
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-10:11:26
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 207, in import_fmea_data
+    cursor.execute(
+pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC SQL Server Driver][SQL Server]String or binary data would be truncated in table 'BKM.dbo.PFMEA_Projects', column 'flow_type'. Truncated value: 'Official R'. (2628) (SQLExecDirectW); [42000] [Microsoft][ODBC SQL Server Driver][SQL Server]The statement has been terminated. (3621)")
+ ---- import_fmea_data
+-------------------Log----------------25/03/01-13:15:06
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 434, in get_control_plan_data
+    'rd2_version': fmea_project_data[5].strip() if fmea_project_data[5] is not None else fmea_project_data[5],
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'int' object has no attribute 'strip'
+ ---- get_fmea_project_details_data
+-------------------Log----------------25/03/01-13:31:52
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 425, in get_control_plan_data
+    cursor.execute("select * from [BKM].[dbo].[PFMEA_Projects_Details] where product = '"+fmea_id+"' and outdated = 0")
+pyodbc.ProgrammingError: ('42S22', "[42S22] [Microsoft][ODBC SQL Server Driver][SQL Server]Invalid column name 'product'. (207) (SQLExecDirectW)")
+ ---- get_fmea_project_details_data
+-------------------Log----------------25/03/01-13:31:59
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 425, in get_control_plan_data
+    cursor.execute("select * from [BKM].[dbo].[PFMEA_Projects_Details] where product = '"+fmea_id+"' and outdated = 0")
+pyodbc.ProgrammingError: ('42S22', "[42S22] [Microsoft][ODBC SQL Server Driver][SQL Server]Invalid column name 'product'. (207) (SQLExecDirectW)")
+ ---- get_fmea_project_details_data
+-------------------Log----------------25/03/01-13:32:12
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 425, in get_control_plan_data
+    cursor.execute("select * from [BKM].[dbo].[PFMEA_Projects_Details] where product = '"+fmea_id+"' and outdated = 0")
+pyodbc.ProgrammingError: ('42S22', "[42S22] [Microsoft][ODBC SQL Server Driver][SQL Server]Invalid column name 'product'. (207) (SQLExecDirectW)")
+ ---- get_fmea_project_details_data
+-------------------Log----------------25/03/01-13:32:56
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 434, in get_control_plan_data
+    'rd2_version': fmea_project_data[5].strip() if fmea_project_data[5] is not None else fmea_project_data[5],
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'int' object has no attribute 'strip'
+ ---- get_fmea_project_details_data
+-------------------Log----------------25/03/01-13:32:58
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 434, in get_control_plan_data
+    'rd2_version': fmea_project_data[5].strip() if fmea_project_data[5] is not None else fmea_project_data[5],
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'int' object has no attribute 'strip'
+ ---- get_fmea_project_details_data
+-------------------Log----------------25/03/01-13:34:43
+Traceback (most recent call last):
+  File "c:\Users\Loc\Desktop\bkm\BKM\controller\fmea.py", line 436, in get_control_plan_data
+    'rd2_version': fmea_project_data[5].strip() if fmea_project_data[5] is not None else fmea_project_data[5],
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'int' object has no attribute 'strip'
+ ---- get_fmea_project_details_data

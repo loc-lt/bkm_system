@@ -1,0 +1,27 @@
+check
+---
+tags:
+  - cmm_plan
+parameters:
+  - name: body
+    description: The body should contain the Update_duplicate_CMM
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "product"
+        - "line"
+      properties:
+        product:
+          type: "product"
+          example: "XXXX"
+        line:
+          type: "line"
+          example: "XXXX"
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

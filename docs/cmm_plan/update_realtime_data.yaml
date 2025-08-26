@@ -1,0 +1,52 @@
+update_realtime_data
+---
+tags:
+  - cmm_plan_oi-realtime
+parameters:
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "measurement-type"
+        - "machine"
+        - "line"
+        - "product"
+        - "num-draw-data"
+      properties:
+        measurement-type:
+          type: "measurement-type"
+          example: "XXXXXXXX"
+        machine:
+          type: "machine"
+          example: "XXXXXXXX"
+        line:
+          type: "line"
+          example: "XXXXXXXX"
+        product:
+          type: "product"
+          example: "XXXXXXXX"
+        num-draw-data:
+          type: "num-draw-data"
+          example: [
+                      {
+                          "num_draw": "xxxx",
+                          "item_measurement": "xxxx",
+                          "type": "xxxx",
+                          "actual": xxxx
+                      },
+                      {
+                          "num_draw": "yyyy",
+                          "item_measurement": "yyyy",
+                          "type": "yyyy",
+                          "actual": yyyy
+                      }  
+                    ]
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

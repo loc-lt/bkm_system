@@ -1,0 +1,27 @@
+history
+---
+tags:
+  - cmm_plan
+parameters:
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "datetime-start"
+        - "datetime-end"
+      properties:
+        datetime-start:
+          type: "datetime-start"
+          example: 'xxxxxx'
+        datetime-end:
+          type: "datetime-end"
+          example: 'xxxxxx'
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

@@ -1,0 +1,47 @@
+save_data
+---
+tags:
+  - cmm_plan_oi-task_input
+parameters:
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "machine"
+        - "product"
+        - "line"
+        - "status"
+        - "time-save"
+        - "final-result"
+        - "note"
+      properties:
+        machine:
+          type: "machine"
+          example: "XXXXXXXX"
+        product:
+          type: "product"
+          example: "XXXXXXXX"
+        line:
+          type: "line"
+          example: "XXXXXXXX"
+        status:
+          type: "status"
+          example: "XXXXXXXX"
+        time-save:
+          type: "time-save"
+          example: "XXXXXXXX"
+        final-result:
+          type: "final-result"
+          example: "XXXXXXXX"
+        note:
+          type: "note"
+          example: "XXXXXXXX"
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data

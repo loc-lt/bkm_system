@@ -1,0 +1,17 @@
+search_by_time
+---
+tags:
+  - work_order-search
+parameters:
+  - in: path
+    name: time_start
+    required: true
+  - in: path
+    name: time_end
+    required: true
+responses:
+  200:
+    description: Redirects to the original link
+
+  400:
+    description: not found

@@ -1,0 +1,31 @@
+update_status
+---
+tags:
+  - cmm_plan
+parameters:
+  - name: body
+    description: The body should contain the insert data
+    in: body
+    required: true
+    schema:
+      type: object
+      required:
+        - "status"
+        - "machine"
+        - "line"
+      properties:
+        status:
+          type: "status"
+          example: 'xxxxxx'
+        machine:
+          type: "machine"
+          example: 'xxxxxx'
+        line:
+          type: "line"
+          example: 'xxxxxx'
+responses:
+  201:
+    description: When a data insert success
+
+  400:
+    description: Fails to insert due to bad request data
